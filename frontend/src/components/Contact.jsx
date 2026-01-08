@@ -60,19 +60,19 @@ const Contact = () => {
     {
       icon: Phone,
       title: t.phone,
-      value: "+251 911267542",
+      value: "+251 911267542 / +251 911618144",
       action: "tel:+251911267542",
     },
     {
       icon: Mail,
       title: t.email,
-      value: "hello@digitalmark.com",
-      action: "mailto:hello@digitalmark.com",
+      value: "Tilahunsb@gmail.com",
+      action: "mailto:Tilahunsb@gmail.com",
     },
     {
       icon: MapPin,
       title: t.location,
-      value: "Addis Ababa, NY 10001",
+      value: "Addis Ababa, Ethiopia",
       action: null,
     },
   ];

@@ -26,7 +26,7 @@ const About = () => {
       aboutTitle: "ስለ እኛ",
       yearsOfExcellence: "የልምድ አመታት",
       aboutText1:
-        "በ[የእርስዎ ኤጀንሲ ስም]፣ ሃሳቦችን ወደ ህይወት ማምጣት ላይ የምንሰራ ዲጂታል ፈጣሪዎች ነን።ስክሪፕቶችን መፃፍ፣ ቪዲዮዎችን ማስተካከል፣ ትኩስ ይዘት መፍጠር ወይም ማህበራዊ ሚዲያንማስተዳደር፣ የምርት ስሞች ከሰዎች ጋር በሚገናኙ መንገዶች ታሪካቸውን እንዲያካፍሉእናግዛቸዋለን።",
+        "በ እቴ ዲጂታል ማርኬቲንግ ፣ ሃሳቦችን ወደ ህይወት ማምጣት ላይ የምንሰራ ዲጂታል ፈጣሪዎች ነን።ስክሪፕቶችን መፃፍ፣ ቪዲዮዎችን ማስተካከል፣ ትኩስ ይዘት መፍጠር ወይም ማህበራዊ ሚዲያንማስተዳደር፣ የምርት ስሞች ከሰዎች ጋር በሚገናኙ መንገዶች ታሪካቸውን እንዲያካፍሉእናግዛቸዋለን።",
       aboutText2: "ግባችን የምርት ስምዎን ጎልቶ እንዲወጣ ለማድረግ፣ በፈጠራ እና በስልትእንዲያድግ ማገዝ ነው።",
       strategicApproach: "ዘርጋታን አቀራረብ",
       clientFocused: "በደንበኛ ላይ ትኩረት",
@@ -70,7 +70,7 @@ const About = () => {
               <div className='absolute -inset-4 bg-orange-500/20 rounded-2xl transform rotate-3'></div>
               <div className='relative bg-black rounded-2xl p-8 md:p-12 shadow-2xl'>
                 <div className='text-orange-500 text-6xl md:text-8xl font-bold mb-4'>
-                  1
+                  10
                 </div>
                 <p className='text-white text-xl md:text-2xl'>
                   {t.yearsOfExcellence}
